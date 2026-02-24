@@ -1,0 +1,80 @@
+.about {
+    padding: 100px 0;
+    background: transparent;
+    position: relative;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: flex-start;
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+}
+
+.sectionTitle {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.paragraph {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.skillsGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 640px) {
+    .skillsGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.skillCard {
+    padding: 2rem;
+    transition: var(--transition-smooth);
+}
+
+.skillCard:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-primary);
+}
+
+.skillIcon {
+    color: var(--accent-primary);
+    margin-bottom: 1.5rem;
+}
+
+.skillName {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.skillLevel {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--accent-secondary);
+    background: rgba(168, 85, 247, 0.1);
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.skillDesc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}

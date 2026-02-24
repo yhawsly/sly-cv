@@ -1,0 +1,48 @@
+.glowContainer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -2;
+    overflow: hidden;
+    pointer-events: none;
+    background: radial-gradient(circle at 50% 50%, rgba(10, 10, 12, 0) 0%, rgba(10, 10, 12, 1) 100%);
+}
+
+.glow {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.15;
+}
+
+.glow1 {
+    top: -10%;
+    left: -10%;
+    background: var(--accent-primary);
+}
+
+.glow2 {
+    bottom: -10%;
+    right: -5%;
+    background: var(--accent-secondary);
+}
+
+.glow3 {
+    top: 40%;
+    left: 30%;
+    background: #06b6d4;
+    /* Cyan */
+    opacity: 0.1;
+}
+
+@media (max-width: 768px) {
+    .glow {
+        width: 300px;
+        height: 300px;
+        filter: blur(80px);
+    }
+}
